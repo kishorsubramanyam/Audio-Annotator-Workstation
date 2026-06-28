@@ -1,0 +1,6 @@
+{
+  "name": "Audio Annotation Workstation",
+  "description": "Desktop-ready suite for manual speaker-lane audio segmentation, dialect metadata, overlaps and word-level alignment with premium Google Drive media backup and sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
